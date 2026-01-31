@@ -1,4 +1,4 @@
-module eccode
+module github.com/teafull/eccode
 
 go 1.25.6
 
